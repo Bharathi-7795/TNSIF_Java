@@ -5,5 +5,9 @@ public class KIA_SpeedLimit {
 	{
 		System.out.println("ALL KIA have speedlimit");
 	}
+	public static void main(String[] args) {
+		KIA_AirBags air=new KIA_AirBags();
+		air.disp_airBag();
+	
 }
-
+}

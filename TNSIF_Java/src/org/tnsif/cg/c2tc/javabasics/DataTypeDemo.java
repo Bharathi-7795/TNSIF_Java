@@ -26,6 +26,7 @@ public class DataTypeDemo {
 	    System.out.println("RestaurantID :"+resturantID);
 	    System.out.println("Delivery Boy Contact :"+deliveryBoyMobile);
 	    System.out.println("Food items :");
+	    //For Each Enhancing
 	    for(String item:foodItems)
 	    {
 	    	System.out.println(" -" + item);
