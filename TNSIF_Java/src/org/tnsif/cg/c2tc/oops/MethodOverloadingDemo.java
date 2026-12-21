@@ -14,7 +14,7 @@ class ShopBill
 	double calculateBill(double price,int quantity , double discountPercent)
 	{
 		double total=price*quantity;
-		return total-(total-discountPercent/100);
+		return total=(total-discountPercent/100);
 	}
 }
 public class MethodOverloadingDemo {
