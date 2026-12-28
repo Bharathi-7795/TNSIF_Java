@@ -4,12 +4,13 @@ import java.sql.Connection;//Represents a connection to the database.
 import java.sql.DriverManager;//Manages JDBC drivers and establishes connections.
 import java.sql.SQLException;//Handles SQL-related exceptions (errors) that occur during database operations.
 
+
 public class PostgresJDBC { // This class contains the main method and the logic to connect to the PostgreSQL database.
 
 	public static void main(String[] args) {
 //jdbcUrl: The URL for connecting to PostgreSQL (using the JDBC PostgreSQL driver).
 		//localhost refers to the local machine, 5432 is the default port for PostgreSQL, and postgres is the database name.
-		    String jdbcUrl = "jdbc:postgresql://localhost:5432/postgres";
+	    String jdbcUrl = "jdbc:postgresql://localhost:5432/postgres";
 	        String username = "postgres";//The PostgreSQL username, in this case, postgres
 	        String password = "postgresql";//The password for the PostgreSQL user (root in this case).
 

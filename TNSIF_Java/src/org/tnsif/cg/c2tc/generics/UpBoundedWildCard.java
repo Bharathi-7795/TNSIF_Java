@@ -4,7 +4,7 @@ package org.tnsif.cg.c2tc.generics;
 
 import java.util.List;
 
-public class UnBoundedWildCard {
+public class UpBoundedWildCard {
 
 	public static void printList(List<?> list)
 	{

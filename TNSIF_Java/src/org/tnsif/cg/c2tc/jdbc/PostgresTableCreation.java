@@ -1,6 +1,6 @@
 package org.tnsif.cg.c2tc.jdbc;
 
-
+import java.sql.*;
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.Statement;
@@ -15,7 +15,7 @@ public class PostgresTableCreation {
          Class.forName("org.postgresql.Driver");//The forName method is used to dynamically load the PostgreSQL JDBC driver class (org.postgresql.Driver) at runtime
          c = DriverManager
             .getConnection("jdbc:postgresql://localhost:5432/postgres",
-            "postgres", "root");
+            "postgres", "postgresql");
          System.out.println("Opened database successfully");
 
          stmt = c.createStatement();//createStatement() method is part of the Connection class, and it creates an object of type Statement. This Statement object is what you use to send SQL queries (commands) to the database.

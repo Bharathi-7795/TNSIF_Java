@@ -14,7 +14,7 @@ public class PostgresSelect {
 	         Class.forName("org.postgresql.Driver");
 	         c = DriverManager
 	            .getConnection("jdbc:postgresql://localhost:5432/postgres",
-	            "postgres", "root");
+	            "postgres", "postgresql");
 	         c.setAutoCommit(false);
 	         System.out.println("Opened database successfully");
 
